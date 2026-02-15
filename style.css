@@ -1,0 +1,67 @@
+body {
+  font-family: "Ubuntu", sans-serif;
+  text-align: center;
+  background-color: chocolate;
+  margin: 275px;
+}
+
+main {
+  padding: 70px;
+  background-color: #3d45aa;
+  border-radius: 50px;
+  width: 500px;
+  height: 350px;
+  text-align: center;
+  display: inline-block;
+}
+section {
+  text-align: center;
+}
+
+.email {
+  background-color: #da3d20;
+  color: aliceblue;
+  height: 15px;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 40px;
+}
+.password {
+  background-color: #da3d20;
+  color: aliceblue;
+  height: 15px;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 40px;
+}
+
+.remember__me {
+  width: 30%;
+  padding-left: 40px;
+  display: inline-block;
+  color: aliceblue;
+  font-size: 17px;
+}
+
+.forgot__password {
+  width: 30%;
+  display: inline-block;
+  padding-left: 40px;
+}
+.forgot__password a {
+  color: aliceblue;
+  text-decoration: none;
+}
+.login-button {
+  display: block;
+  margin-top: 30px;
+  margin-left: 37%;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  padding-right: 50px;
+  padding-left: 50px;
+  background-color: #f8843f;
+  color: aliceblue;
+  border: solid 3px rgb(191, 219, 30);
+  border-radius: 7px;
+}
